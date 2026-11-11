@@ -2,43 +2,29 @@
 
 """Problem 37: Truncatable Primes"""
 
-from math import log10
-
-from utils import is_prime, prime_sieve_lazy
+from utils import is_prime
 
 
-def is_truncatable(p):  # check if the prime is right-/left-truncatable
-    if p < 10:
-        return False
-    t = p // 10
-
-    while t > 0:
-        if not is_prime(t):
+def is_left_truncatable(p):
+    m = 10
+    while m < p:
+        if not is_prime(p % m):
             return False
-        t //= 10
-
-    k = int(log10(p))
-    t = p % 10**k
-
-    while t > 0:
-        if not is_prime(t):
-            return False
-        k -= 1
-        t %= 10**k
-
+        m *= 10
     return True
 
 
 def main():
-    res = cnt = 0
+    res = 0
+    primes = (2, 3, 5, 7)
 
-    for p in prime_sieve_lazy():
-        if is_truncatable(p):
-            res += p
-            cnt += 1
+    # there are only 83 right-truncatable primes, so the loop ends on its own
+    while primes:
+        candidates = [10*p + d for p in primes for d in (1, 3, 7, 9)]
+        primes = tuple(filter(is_prime, candidates))
+        res += sum(filter(is_left_truncatable, primes))
 
-            if cnt == 11:
-                return res
+    return res
 
 
 if __name__ == "__main__":

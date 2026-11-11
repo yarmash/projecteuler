@@ -3,7 +3,7 @@
 """Problem 84: Monopoly Odds"""
 
 from heapq import nlargest
-from random import choice, shuffle
+from random import choices, shuffle
 
 
 class Dice:
@@ -13,8 +13,8 @@ class Dice:
         self.rolls = [(i, j) for i in range(1, sides + 1)
                       for j in range(1, sides + 1)]
 
-    def roll(self):
-        return choice(self.rolls)
+    def roll(self, times):
+        return choices(self.rolls, k=times)
 
 
 class Deck:
@@ -39,9 +39,7 @@ def main():
     visits = [0]*40
     doubles = 0  # consecutive doubles
 
-    for _ in range(1_000_000):
-        roll = dice.roll()
-
+    for roll in dice.roll(1_000_000):
         if roll[0] == roll[1]:
             if doubles == 2:
                 doubles = 0

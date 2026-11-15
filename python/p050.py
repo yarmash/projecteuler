@@ -12,7 +12,7 @@ def main():
 
     cnt, res = 21, 953
 
-    for i in range(len(primes)-21):
+    for i in range(len(primes)-cnt):
         s = primes[i]
 
         for k in range(i+1, len(primes)):
@@ -20,8 +20,8 @@ def main():
 
             if s > lim: break
 
-            if s in primes_set and k - i > cnt:
-                cnt = k - i
+            if s in primes_set and k - i + 1 > cnt:
+                cnt = k - i + 1
                 res = s
 
     return res

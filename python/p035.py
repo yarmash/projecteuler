@@ -2,9 +2,9 @@
 
 """Problem 35: Circular Primes"""
 
-from itertools import repeat
+from itertools import product, repeat
 
-from utils import prime_sieve
+from utils import is_prime
 
 
 def rotations(n):
@@ -27,17 +27,14 @@ def rotations(n):
 
 
 def main():
-    primes = prime_sieve(1000000)
-    primes_set = set(primes)
+    cnt = 2  # 2 and 5
 
-    cnt = 0
-
-    for p in primes:
-        for r in rotations(p):
-            if r not in primes_set:
-                break
-        else:
-            cnt += 1
+    # Every digit of a circular prime ends one of its rotations, so all the
+    # others are made of the digits 1, 3, 7 and 9
+    for ndigits in range(1, 7):
+        for digits in product("1379", repeat=ndigits):
+            if all(map(is_prime, rotations(int("".join(digits))))):
+                cnt += 1
     return cnt
 
 

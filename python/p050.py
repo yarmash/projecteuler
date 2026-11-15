@@ -2,36 +2,32 @@
 
 """Problem 50: Consecutive Prime Sum"""
 
-from itertools import accumulate, islice
-from operator import sub
+from itertools import count
 
-from utils import prime_sieve
+from utils import is_prime, prime_sieve_lazy
 
 
 def main():
     lim = 1_000_000
-    primes = prime_sieve(lim)
-    primes_set = frozenset(primes)
+
+    primes = prime_sieve_lazy()
 
     # find the longest possible window
-    prefix_sum = max_length = 0
-    for p in primes:
-        if prefix_sum + p >= lim:
-            break
-        prefix_sum += p
-        max_length += 1
+    prefix_sums = [0]
+    while prefix_sums[-1] < lim:
+        prefix_sums.append(prefix_sums[-1] + next(primes))
+    max_length = len(prefix_sums) - 2  # excluding the leading 0 and the sum that reached lim
 
     for length in range(max_length, 0, -1):
-        # Sliding a window adds the prime entering it and drops the one leaving
-        deltas = map(sub, islice(primes, length, None), primes)
-        for total in accumulate(deltas, initial=prefix_sum):
+        for start in count():
+            end = start + length
+            if end == len(prefix_sums):
+                prefix_sums.append(prefix_sums[-1] + next(primes))
+            total = prefix_sums[end] - prefix_sums[start]
             if total >= lim:
                 break
-            if total in primes_set:
+            if is_prime(total):
                 return total
-
-        # Shorten the prefix for the next length
-        prefix_sum -= primes[length - 1]
 
 
 if __name__ == "__main__":

@@ -15,7 +15,7 @@ What is in here
 
 - `python/` - the main collection, currently 100+ `pNNN.py` solutions.
 - `python/utils.py` - shared number theory and combinatorics helpers.
-- `python/tests/` - pytest/unittest coverage for selected solutions and helpers.
+- `python/tests/` - pytest coverage for selected solutions and helpers.
 - `c/`, `go/`, `java/`, `perl/`, `scheme/` - alternate-language solutions and
   quick comparisons for a handful of problems.
 - `data/` - input files used by Euler problems, such as matrices, words,
@@ -41,13 +41,8 @@ Most files are also executable, so this works too:
 ./p001.py
 ```
 
-Run the test suite from the same directory:
-
-```sh
-python -m unittest -v tests/*.py
-```
-
-For pytest, use the development environment:
+The test suite uses pytest, so it runs through the development environment.
+From the same directory:
 
 ```sh
 uv run pytest

@@ -3,7 +3,7 @@
 """Problem 126: Cuboid Layers"""
 
 
-def main():
+def solve():
     # guessed search ceiling: counts are exact for all layer sizes <= lim,
     # so this only assumes the answer lies below it
     lim = 20000
@@ -31,4 +31,4 @@ def main():
 
 
 if __name__ == "__main__":
-    print(main())
+    print(solve())

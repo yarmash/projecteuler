@@ -7,7 +7,7 @@ from itertools import permutations
 from utils import is_pandigital
 
 
-def main():
+def solve():
     products = set()
     digits = (1, 2, 3, 4, 5, 6, 7, 8, 9)
 
@@ -36,4 +36,4 @@ def main():
     return sum(products)
 
 if __name__ == "__main__":
-    print(main())
+    print(solve())

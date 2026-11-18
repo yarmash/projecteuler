@@ -4,7 +4,7 @@
 
 
 # http://en.wikipedia.org/wiki/Farey_sequence
-def main():
+def solve():
     lim = 1_000_000
 
     phis = list(range(lim+1))
@@ -18,4 +18,4 @@ def main():
 
 
 if __name__ == "__main__":
-    print(main())
+    print(solve())

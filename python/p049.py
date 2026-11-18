@@ -5,7 +5,7 @@
 from utils import prime_sieve
 
 
-def main():
+def solve():
     primes = [p for p in prime_sieve(10000)
               if p > 1000 and p not in {1487, 4817, 8147}]
     primes_set = frozenset(primes)
@@ -30,4 +30,4 @@ def main():
 
 
 if __name__ == "__main__":
-    print(main())
+    print(solve())

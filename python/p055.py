@@ -15,7 +15,7 @@ def reverse(num):
     return r
 
 
-def main():
+def solve():
     cnt = 0
 
     for i in range(1, 10000):
@@ -30,4 +30,4 @@ def main():
     return cnt
 
 if __name__ == "__main__":
-    print(main())
+    print(solve())

@@ -5,7 +5,7 @@
 from calendar import isleap as is_leap_year
 
 
-def main():
+def solve():
     numdays = (31, 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31)
     weekday = 2  # Tuesday, 1 Jan 1901, with Sunday represented as 0
     sundays = 0
@@ -22,4 +22,4 @@ def main():
 
 
 if __name__ == "__main__":
-    print(main())
+    print(solve())

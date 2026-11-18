@@ -24,7 +24,7 @@ def run(num):
     mod = import_module(mod_name)
 
     begin = process_time()
-    answer = mod.main()
+    answer = mod.solve()
     time = process_time() - begin
 
     return answer, time

@@ -5,7 +5,7 @@
 from math import comb
 
 
-def main():
+def solve():
     ndigits = 100
     # numbers of combinations w/ replacement = (n + k - 1)! / k!(n - 1)!
     return sum([comb(9+k, k) + comb(8+k, k)
@@ -13,4 +13,4 @@ def main():
 
 
 if __name__ == '__main__':
-    print(main())
+    print(solve())

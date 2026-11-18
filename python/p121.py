@@ -6,7 +6,7 @@ from itertools import combinations
 from math import factorial, prod
 
 
-def main():
+def solve():
     turns = 15
     prob = sum(map(prod, (*combinations(range(1, turns+1), n)
                           for n in range((turns+1)//2))))
@@ -14,4 +14,4 @@ def main():
 
 
 if __name__ == "__main__":
-    print(main())
+    print(solve())

@@ -5,7 +5,7 @@
 from itertools import combinations_with_replacement
 
 
-def main():
+def solve():
     digits = "0123456789"
     powers = {d: i**5 for i, d in enumerate(digits)}
 
@@ -21,4 +21,4 @@ def main():
     return sum(psums) - 1
 
 if __name__ == "__main__":
-    print(main())
+    print(solve())

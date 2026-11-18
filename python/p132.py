@@ -5,7 +5,7 @@
 from utils import prime_sieve_lazy
 
 
-def main():
+def solve():
     factors = []
 
     for prime in prime_sieve_lazy():
@@ -16,4 +16,4 @@ def main():
 
 
 if __name__ == "__main__":
-    print(main())
+    print(solve())

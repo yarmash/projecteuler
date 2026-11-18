@@ -7,7 +7,7 @@ from collections import Counter
 from utils import get_path
 
 
-def main():
+def solve():
     with get_path("data", "0059_cipher.txt").open() as data_file:
         codes = [int(code) for code in data_file.read().split(",")]
 
@@ -22,4 +22,4 @@ def main():
 
 
 if __name__ == "__main__":
-    print(main())
+    print(solve())

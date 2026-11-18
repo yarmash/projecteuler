@@ -3,7 +3,7 @@
 """Problem 73: Counting Fractions in a Range"""
 
 
-def main():
+def solve():
     limit = 12000
     count = 0
     top = 0
@@ -30,4 +30,4 @@ def main():
 
 
 if __name__ == "__main__":
-    print(main())
+    print(solve())

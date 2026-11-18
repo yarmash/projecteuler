@@ -7,7 +7,7 @@ from itertools import count
 from utils import is_prime
 
 
-def main():
+def solve():
     composites = []
 
     for n in count(9, 2):
@@ -19,4 +19,4 @@ def main():
 
 
 if __name__ == "__main__":
-    print(main())
+    print(solve())

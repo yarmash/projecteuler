@@ -4,7 +4,7 @@
 
 
 # http://en.wikipedia.org/wiki/Lagrange_polynomial
-def main():
+def solve():
     terms = [sum([(-x)**k for k in range(11)]) for x in range(1, 11)]
     fits_sum = 1
 
@@ -21,4 +21,4 @@ def main():
     return fits_sum
 
 if __name__ == "__main__":
-    print(main())
+    print(solve())

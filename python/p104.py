@@ -7,7 +7,7 @@ from math import log10, sqrt
 from utils import is_pandigital
 
 
-def main():
+def solve():
     a, b, cnt = 1, 1, 2
     # https://en.wikipedia.org/wiki/Fibonacci_number#Relation_to_the_golden_ratio
     φ = (1 + sqrt(5)) / 2
@@ -24,4 +24,4 @@ def main():
                 return cnt
 
 if __name__ == "__main__":
-    print(main())
+    print(solve())

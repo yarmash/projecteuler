@@ -5,7 +5,7 @@
 from utils import get_path
 
 
-def main():
+def solve():
     chars_saved = 0
 
     # From the problem definition:
@@ -33,4 +33,4 @@ def main():
 
 
 if __name__ == "__main__":
-    print(main())
+    print(solve())

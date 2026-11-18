@@ -5,7 +5,7 @@
 from utils import get_path
 
 
-def main():
+def solve():
     with get_path("data", "matrix.txt").open() as data_file:
         matrix = [[int(x) for x in line.split(",")] for line in data_file]
 
@@ -28,4 +28,4 @@ def main():
 
 
 if __name__ == "__main__":
-    print(main())
+    print(solve())

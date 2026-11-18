@@ -12,7 +12,7 @@ def is_cyclic(m, n):
     return m % 100 == n // 100
 
 
-def main():
+def solve():
     numbers = [  # the ranges can be figured out using the respective formulas
         [nth_triangle(i) for i in range(45, 141)],  # 4-digit triangle numbers
         [nth_square(i) for i in range(31, 100)],  # 4-digit square numbers
@@ -51,4 +51,4 @@ def main():
 
 
 if __name__ == "__main__":
-    print(main())
+    print(solve())

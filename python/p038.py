@@ -7,7 +7,7 @@ from itertools import permutations
 from utils import is_pandigital
 
 
-def main():
+def solve():
     # The number to beat is 918273645.
     # The starting number can't be in the form 9X or 9XX, as that would
     # produce too few or too many digits. Thus, it must be in the form 9XXX.
@@ -20,4 +20,4 @@ def main():
             return prod
 
 if __name__ == "__main__":
-    print(main())
+    print(solve())

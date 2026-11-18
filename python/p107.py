@@ -48,7 +48,7 @@ class Graph:
             yield edge
 
 
-def main():
+def solve():
     N = 40
     total = spanning = 0
     graph = Graph(N)
@@ -84,4 +84,4 @@ def main():
 
 
 if __name__ == "__main__":
-    print(main())
+    print(solve())

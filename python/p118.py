@@ -8,7 +8,7 @@ from itertools import permutations
 from utils import prime_sieve
 
 
-def main():
+def solve():
     primes = prime_sieve(100_000)
 
     @lru_cache(maxsize=None)
@@ -44,4 +44,4 @@ def main():
 
 
 if __name__ == "__main__":
-    print(main())
+    print(solve())

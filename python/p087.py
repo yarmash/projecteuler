@@ -5,7 +5,7 @@
 from utils import prime_sieve
 
 
-def main():
+def solve():
     lim = 50*10**6
     lim_square = int((lim - 2**3 - 2**4) ** (1/2))
     lim_cube = int((lim - 2**2 - 2**4) ** (1/3))
@@ -27,4 +27,4 @@ def main():
     return len(numbers)
 
 if __name__ == "__main__":
-    print(main())
+    print(solve())

@@ -5,7 +5,7 @@
 from math import isqrt
 
 
-def main():
+def solve():
     num = 600851475143
     max_factor = isqrt(num)
     factor = last_factor = 3
@@ -22,4 +22,4 @@ def main():
 
 
 if __name__ == "__main__":
-    print(main())
+    print(solve())

@@ -6,7 +6,7 @@ from itertools import repeat
 from math import log10
 
 
-def main():
+def solve():
     num, den, cnt = 3, 2, 0
 
     for _ in repeat(None, 1000):
@@ -18,4 +18,4 @@ def main():
     return cnt
 
 if __name__ == "__main__":
-    print(main())
+    print(solve())

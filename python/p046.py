@@ -5,7 +5,7 @@
 from utils import is_prime
 
 
-def main():
+def solve():
     primes = {2}
     n = 3
 
@@ -23,4 +23,4 @@ def main():
         n += 2
 
 if __name__ == "__main__":
-    print(main())
+    print(solve())

@@ -39,7 +39,7 @@ def is_prime(n, primes=primes, primes_set=primes_set):
     return True
 
 
-def main():
+def solve():
     number = 1
     cnt = 0
     step = 2
@@ -58,4 +58,4 @@ def main():
             step += 2
 
 if __name__ == "__main__":
-    print(main())
+    print(solve())

@@ -7,7 +7,7 @@ from itertools import count
 from utils import is_pentagonal
 
 
-def main():
+def solve():
     # P(n+k)-P(n) = 3kn + P(k), P(n+k)-P(n) = P(m)
     pm = 1
     for m in count(1):
@@ -22,4 +22,4 @@ def main():
         pm += 3*m + 1
 
 if __name__ == "__main__":
-    print(main())
+    print(solve())

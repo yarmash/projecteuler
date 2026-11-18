@@ -2,7 +2,7 @@
 
 """Problem 63: Powerful Digit Counts"""
 
-def main():
+def solve():
     cnt = 0
 
     # if num >= 10, num^n has more than n digits for each n
@@ -18,4 +18,4 @@ def main():
 
 
 if __name__ == "__main__":
-    print(main())
+    print(solve())

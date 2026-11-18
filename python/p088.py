@@ -5,7 +5,7 @@
 from math import sqrt
 
 
-def main():
+def solve():
     # the minimal product-sum for some k is between k and 2k
     # 2k is a guaranteed solution as the set {2, k} can be padded with k-2 ones
 
@@ -34,4 +34,4 @@ def main():
 
 
 if __name__ == "__main__":
-    print(main())
+    print(solve())

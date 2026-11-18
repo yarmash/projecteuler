@@ -5,7 +5,7 @@
 from itertools import count
 
 
-def main():
+def solve():
 
     bouncy = 0
     total = 100
@@ -41,4 +41,4 @@ def main():
             return n
 
 if __name__ == "__main__":
-    print(main())
+    print(solve())

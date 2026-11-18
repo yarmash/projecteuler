@@ -5,7 +5,7 @@
 from math import ceil, log10, sqrt
 
 
-def main():
+def solve():
     # F(n) is φ^n / √5 rounded to the nearest integer, so
     # F(n) >= 10^999 once n*log10(φ) - log10(√5) >= 999
     φ = (1 + sqrt(5)) / 2
@@ -13,4 +13,4 @@ def main():
 
 
 if __name__ == "__main__":
-    print(main())
+    print(solve())

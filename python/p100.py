@@ -3,7 +3,7 @@
 """Problem 100: Arranged Probability"""
 
 
-def main():
+def solve():
     # taking n as the number of disks and k as number of blue disks, we derive
     # (2n-1)^2 - 2(2k-1)^2 = -1, or x^2 - 2y^2 = -1 (Pell Equation)
     # The fundamental solution is (1,1), and subsequent solutions are given
@@ -17,4 +17,4 @@ def main():
     return (y + 1) // 2
 
 if __name__ == "__main__":
-    print(main())
+    print(solve())

@@ -5,7 +5,7 @@
 from itertools import combinations_with_replacement
 
 
-def main():
+def solve():
     scores = [0, 25, 50] + [j*i for i in range(1, 21) for j in range(1, 4)]
     doubles = list(range(2, 41, 2)) + [50]
 
@@ -19,4 +19,4 @@ def main():
 
 
 if __name__ == "__main__":
-    print(main())
+    print(solve())

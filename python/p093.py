@@ -15,7 +15,7 @@ def calc_consecutive(targets):
     return i
 
 
-def main():
+def solve():
     max_consecutive = 0
     operations = (add, sub, mul, truediv)
 
@@ -50,4 +50,4 @@ def main():
 
 
 if __name__ == "__main__":
-    print(main())
+    print(solve())

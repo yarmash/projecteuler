@@ -5,7 +5,7 @@
 from math import gcd
 
 
-def main():
+def solve():
     lim = 120000
 
     rads = [1]*lim
@@ -36,4 +36,4 @@ def main():
 
 
 if __name__ == "__main__":
-    print(main())
+    print(solve())

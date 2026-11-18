@@ -5,7 +5,7 @@
 from math import gcd, isqrt
 
 
-def main(limit=1_500_000):
+def solve(limit=1_500_000):
     increment = bytes([*range(1, 256), 255])  # a counter that reaches 255 stays there
     perimeters = bytearray(limit + 1)
 
@@ -21,4 +21,4 @@ def main(limit=1_500_000):
 
 
 if __name__ == "__main__":
-    print(main())
+    print(solve())

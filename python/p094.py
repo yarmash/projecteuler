@@ -3,7 +3,7 @@
 """Problem 94: Almost Equilateral Triangles"""
 
 
-def main():
+def solve():
     max_perimeter = 10**9
     psum = 0
     # By writing x = (3*a +- 1)/2 and y = h, we get the Pell equation:
@@ -25,4 +25,4 @@ def main():
     return psum
 
 if __name__ == "__main__":
-    print(main())
+    print(solve())

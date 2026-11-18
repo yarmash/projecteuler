@@ -5,7 +5,7 @@
 from itertools import combinations
 
 
-def main():
+def solve():
     cnt = 0
 
     # "10 choose 6" == 210 combinations
@@ -37,4 +37,4 @@ def main():
     return cnt
 
 if __name__ == "__main__":
-    print(main())
+    print(solve())

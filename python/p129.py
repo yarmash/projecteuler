@@ -6,7 +6,7 @@ from itertools import count
 from math import ceil, log10
 
 
-def main():
+def solve():
     lim = 1_000_000
 
     for n in count(lim if lim & 1 else lim + 1, 2):  # A(n) <= n
@@ -22,4 +22,4 @@ def main():
                 return n
 
 if __name__ == "__main__":
-    print(main())
+    print(solve())

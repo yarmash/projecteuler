@@ -8,7 +8,7 @@ from heapq import heappop, heappush
 from utils import is_permutation, prime_sieve
 
 
-def main():
+def solve():
     # n cannot be prime^k (k = [1, 2, ...]) because prime^k and phi(prime^k)
     # cannot be a permutation of each other
 
@@ -55,4 +55,4 @@ def main():
 
 
 if __name__ == "__main__":
-    print(main())
+    print(solve())

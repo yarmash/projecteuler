@@ -14,7 +14,7 @@ def is_left_truncatable(p):
     return True
 
 
-def main():
+def solve():
     res = 0
     primes = (2, 3, 5, 7)
 
@@ -28,4 +28,4 @@ def main():
 
 
 if __name__ == "__main__":
-    print(main())
+    print(solve())

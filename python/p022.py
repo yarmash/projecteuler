@@ -7,7 +7,7 @@ import string
 from utils import get_path
 
 
-def main():
+def solve():
     names = get_path('data', 'names.txt').read_text().split('","')
     names[0] = names[0][1:]
     names[-1] = names[-1][:-1]
@@ -20,4 +20,4 @@ def main():
 
 
 if __name__ == '__main__':
-    print(main())
+    print(solve())

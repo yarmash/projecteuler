@@ -7,7 +7,7 @@ from math import log2
 from utils import get_path
 
 
-def main():
+def solve():
     with get_path("data", "base_exp.txt").open() as data_file:
         line = max_val = 0
 
@@ -23,4 +23,4 @@ def main():
 
 
 if __name__ == "__main__":
-    print(main())
+    print(solve())

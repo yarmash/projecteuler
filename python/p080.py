@@ -7,7 +7,7 @@ from math import isqrt
 from utils import sum_digits
 
 
-def main():
+def solve():
 
     total = 0
 
@@ -19,4 +19,4 @@ def main():
 
 
 if __name__ == "__main__":
-    print(main())
+    print(solve())

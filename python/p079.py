@@ -5,7 +5,7 @@
 from utils import get_path
 
 
-def main():
+def solve():
     with get_path("data", "keylog.txt").open() as data_file:
         keys = [line.rstrip() for line in data_file]
 
@@ -21,4 +21,4 @@ def main():
 
 
 if __name__ == "__main__":
-    print(main())
+    print(solve())

@@ -19,9 +19,9 @@ def digit(n):
     return int(str(first + offset)[idx])
 
 
-def main():
+def solve():
     return prod(digit(10**x) for x in range(7))
 
 
 if __name__ == "__main__":
-    print(main())
+    print(solve())

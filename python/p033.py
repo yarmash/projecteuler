@@ -6,7 +6,7 @@ from fractions import Fraction
 from math import prod
 
 
-def main():
+def solve():
     # the numbers need to be of the form AX/XB (e.g. 49/98): cancelling
     # a shared tens or units digit forces a == b, so no other form works
     return prod(
@@ -18,4 +18,4 @@ def main():
 
 
 if __name__ == "__main__":
-    print(main())
+    print(solve())

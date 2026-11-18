@@ -7,7 +7,7 @@ from itertools import count
 from utils import is_square
 
 
-def main():
+def solve():
     cnt = 0
     for a in count(1):
         for s in range(2, 2*a+1):
@@ -20,4 +20,4 @@ def main():
 
 
 if __name__ == '__main__':
-    print(main())
+    print(solve())

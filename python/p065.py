@@ -7,7 +7,7 @@ from itertools import repeat
 from utils import convergent_fractions, sum_digits
 
 
-def main():
+def solve():
     # e = [2; 1,2,1, 1,4,1, 1,6,1, ...]
     def quotients():
         k = 2
@@ -26,4 +26,4 @@ def main():
 
 
 if __name__ == "__main__":
-    print(main())
+    print(solve())

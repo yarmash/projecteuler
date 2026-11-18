@@ -2,7 +2,7 @@
 
 """Problem 52: Permuted Multiples"""
 
-def main():
+def solve():
     e = 1
 
     while True:
@@ -16,4 +16,4 @@ def main():
         e += 1
 
 if __name__ == "__main__":
-    print(main())
+    print(solve())

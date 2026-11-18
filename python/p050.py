@@ -7,7 +7,7 @@ from itertools import count
 from utils import is_prime, prime_sieve_lazy
 
 
-def main():
+def solve():
     lim = 1_000_000
 
     primes = prime_sieve_lazy()
@@ -31,4 +31,4 @@ def main():
 
 
 if __name__ == "__main__":
-    print(main())
+    print(solve())

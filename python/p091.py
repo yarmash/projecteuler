@@ -5,7 +5,7 @@
 from math import gcd
 
 
-def main():
+def solve():
     N = 50
     triangles = 0
 
@@ -24,4 +24,4 @@ def main():
     return triangles
 
 if __name__ == "__main__":
-    print(main())
+    print(solve())

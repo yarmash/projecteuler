@@ -26,10 +26,10 @@ def palindromes(oddlength, lim=1_000_000):
         p = mk_palindrome(i, oddlength)
 
 
-def main():
+def solve():
     # sum of the palindromes of the form xyz+yx and xyz+zyx
     return sum(palindromes(True)) + sum(palindromes(False))
 
 
 if __name__ == "__main__":
-    print(main())
+    print(solve())

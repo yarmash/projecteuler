@@ -5,7 +5,7 @@
 from utils import pdsums_sieve
 
 
-def main():
+def solve():
     limit = 1000000
     dsums = pdsums_sieve(limit)
     max_len = min_elem = 0
@@ -33,4 +33,4 @@ def main():
     return min_elem
 
 if __name__ == "__main__":
-    print(main())
+    print(solve())

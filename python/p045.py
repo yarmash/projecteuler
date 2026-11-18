@@ -5,7 +5,7 @@
 from utils import hexagonal_numbers, is_pentagonal
 
 
-def main():
+def solve():
     cnt = 0
 
     for num in hexagonal_numbers():
@@ -16,4 +16,4 @@ def main():
 
 
 if __name__ == "__main__":
-    print(main())
+    print(solve())

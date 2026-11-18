@@ -26,7 +26,7 @@ def rotations(n):
         yield n
 
 
-def main():
+def solve():
     cnt = 2  # 2 and 5
 
     # Every digit of a circular prime ends one of its rotations, so all the
@@ -39,4 +39,4 @@ def main():
 
 
 if __name__ == "__main__":
-    print(main())
+    print(solve())

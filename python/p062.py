@@ -3,7 +3,7 @@
 """Problem 62: Cubic Permutations"""
 
 
-def main(N=5):
+def solve(N=5):
     num, bound = 1, 10
     cubes = {}
     candidates = []
@@ -28,4 +28,4 @@ def main(N=5):
 
 
 if __name__ == '__main__':
-    print(main())
+    print(solve())

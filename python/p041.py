@@ -21,7 +21,7 @@ def is_pandigital(n, digits):
     return flags == ((1 << digits) - 1) << 1
 
 
-def main():
+def solve():
     digits = "987654321"
 
     # only 7- or 4-digit numbers need to be considered
@@ -34,4 +34,4 @@ def main():
                 return n
 
 if __name__ == "__main__":
-    print(main())
+    print(solve())

@@ -15,9 +15,9 @@ def num(factors):
     return prod(f[0]**f[1] for f in factors)
 
 
-def main(lim=1000,
-         # the number of primes to be considered is ceil(log3(lim*2))
-         primes=(2, 3, 5, 7, 11, 13, 17)):
+def solve(lim=1000,
+          # the number of primes to be considered is ceil(log3(lim*2))
+          primes=(2, 3, 5, 7, 11, 13, 17)):
 
     min_n = float("inf")
     lim = lim*2 - 1
@@ -48,4 +48,4 @@ def main(lim=1000,
 
 
 if __name__ == "__main__":
-    print(main())
+    print(solve())

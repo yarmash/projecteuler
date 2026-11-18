@@ -101,7 +101,7 @@ def solve_puzzle(grid):
     return int("".join(*cell for cell in candidates[0][:3]))
 
 
-def main():
+def solve():
     nsum = 0
 
     with get_path("data", "sudoku.txt").open() as data_file:
@@ -118,4 +118,4 @@ def main():
 
 
 if __name__ == "__main__":
-    print(main())
+    print(solve())

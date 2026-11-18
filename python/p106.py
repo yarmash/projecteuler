@@ -13,7 +13,7 @@ def nth_catalan_number(n):
     return comb(2*n, n) // (n + 1)
 
 
-def main():
+def solve():
     n = 12
     return sum(
         # the catalan numbers specify subsets that don't need to be tested
@@ -22,4 +22,4 @@ def main():
 
 
 if __name__ == '__main__':
-    print(main())
+    print(solve())

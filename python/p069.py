@@ -5,7 +5,7 @@
 from utils import prime_sieve_lazy
 
 
-def main():
+def solve():
     lim = 1000000
     res = 1
 
@@ -17,4 +17,4 @@ def main():
     return res
 
 if __name__ == "__main__":
-    print(main())
+    print(solve())

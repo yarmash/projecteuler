@@ -3,7 +3,7 @@
 """Problem 13: Large Sum"""
 
 
-def main():
+def solve():
     numbers = [
         37107287533902102798797998220837590246510135740250,
         46376937677490009712648124896970078050417018260538,
@@ -109,4 +109,4 @@ def main():
     return str(sum(numbers))[:10]
 
 if __name__ == "__main__":
-    print(main())
+    print(solve())

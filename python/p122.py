@@ -5,7 +5,7 @@
 from collections import deque
 
 
-def main():
+def solve():
     lim = 200
 
     cache = {}
@@ -27,4 +27,4 @@ def main():
 
 
 if __name__ == "__main__":
-    print(main())
+    print(solve())

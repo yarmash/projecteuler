@@ -5,7 +5,7 @@
 from functools import lru_cache
 
 
-def main():
+def solve():
 
     @lru_cache(maxsize=None)
     def count(k, n):
@@ -19,4 +19,4 @@ def main():
     return count(1, 100) - 1
 
 if __name__ == "__main__":
-    print(main())
+    print(solve())

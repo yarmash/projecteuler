@@ -3,7 +3,7 @@
 """Problem 14: Longest Collatz Sequence"""
 
 
-def main():
+def solve():
 
     lim = 1_000_000
 
@@ -38,4 +38,4 @@ def main():
     return num
 
 if __name__ == "__main__":
-    print(main())
+    print(solve())

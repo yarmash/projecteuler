@@ -3,7 +3,7 @@
 """Problem 43: Sub-string Divisibility"""
 
 
-def main():
+def solve():
     def sum_pandigitals(digits, num):
         if (len(digits) == 7 and num % 17 or
             len(digits) == 6 and (num//10) % 13 or
@@ -27,4 +27,4 @@ def main():
 
 
 if __name__ == "__main__":
-    print(main())
+    print(solve())

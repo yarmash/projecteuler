@@ -31,7 +31,7 @@ class Deck:
         return self.cards[self.index]
 
 
-def main():
+def solve():
     dice = Dice(sides=4)
     ch_deck = Deck()
     cc_deck = Deck()
@@ -101,4 +101,4 @@ def main():
 
 
 if __name__ == '__main__':
-    print(main())
+    print(solve())

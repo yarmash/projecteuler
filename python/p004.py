@@ -5,7 +5,7 @@
 from utils import is_palindrome
 
 
-def main():
+def solve():
     n = 0
 
     for x in range(999, 99, -1):
@@ -18,4 +18,4 @@ def main():
     return n
 
 if __name__ == "__main__":
-    print(main())
+    print(solve())

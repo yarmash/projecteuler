@@ -3,7 +3,7 @@
 """Problem 124: Ordered Radicals"""
 
 
-def main():
+def solve():
     lim = 100_000
 
     rads = [1]*(lim+1)
@@ -17,4 +17,4 @@ def main():
 
 
 if __name__ == "__main__":
-    print(main())
+    print(solve())

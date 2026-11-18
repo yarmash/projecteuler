@@ -5,7 +5,7 @@
 from utils import is_prime, prime_sieve_lazy
 
 
-def main():
+def solve():
     for prime in prime_sieve_lazy():
         if prime < 10**4:  # rewind to the first 5-digit prime
             continue
@@ -33,4 +33,4 @@ def main():
                             return prime
 
 if __name__ == '__main__':
-    print(main())
+    print(solve())

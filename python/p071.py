@@ -2,7 +2,7 @@
 
 """Problem 71: Ordered Fractions"""
 
-def main():
+def solve():
     # http://en.wikipedia.org/wiki/Farey_sequence
     a, b, c, d = 0, 1000000, 3, 7
 
@@ -14,4 +14,4 @@ def main():
 
 
 if __name__ == "__main__":
-    print(main())
+    print(solve())

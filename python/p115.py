@@ -3,7 +3,7 @@
 """Problem 115: Counting Block Combinations II"""
 
 
-def main():
+def solve():
     tile_len = 50
     ways = [1]*(tile_len-1) + [2, 4]
 
@@ -21,4 +21,4 @@ def main():
 
 
 if __name__ == '__main__':
-    print(main())
+    print(solve())

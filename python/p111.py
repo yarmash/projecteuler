@@ -8,7 +8,7 @@ from itertools import combinations, product
 from utils import is_prime
 
 
-def main():
+def solve():
     D = 10
     digits = (0, 1, 2, 3, 4, 5, 6, 7, 8, 9)
     total = 0
@@ -36,4 +36,4 @@ def main():
 
 
 if __name__ == "__main__":
-    print(main())
+    print(solve())

@@ -19,7 +19,7 @@ def quotients(n):
         for i in f:
             yield i
 
-def main():
+def solve():
     lim = 1000
     res = max_x = 0
     squares = {x*x for x in range(2, int(sqrt(lim)) + 1)}
@@ -37,4 +37,4 @@ def main():
     return res
 
 if __name__ == "__main__":
-    print(main())
+    print(solve())

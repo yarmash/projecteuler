@@ -5,7 +5,7 @@
 from utils import pdsums_sieve
 
 
-def main():
+def solve():
     limit = 10_000
     dsums = pdsums_sieve(limit)
     asum = 0
@@ -18,4 +18,4 @@ def main():
     return asum
 
 if __name__ == "__main__":
-    print(main())
+    print(solve())

@@ -2,7 +2,7 @@
 
 """Problem 85: Counting Rectangles"""
 
-def main():
+def solve():
 
     # A rectangle on a grid is bounded by two vertical grid lines and two
     # horizontal grid lines. In an a x b grid the number of rectangles is
@@ -36,4 +36,4 @@ def main():
 
 
 if __name__ == "__main__":
-    print(main())
+    print(solve())

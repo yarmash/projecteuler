@@ -5,7 +5,7 @@
 from itertools import combinations_with_replacement
 
 
-def main():
+def solve():
     factorials = (1, 1, 2, 6, 24, 120, 720, 5040, 40320, 362880)
     cache = {0: 2, 1: 1, 145: 1, 169: 3, 871: 2, 872: 2, 69: 5, 78: 4, 540: 2}
 
@@ -69,4 +69,4 @@ def main():
     return chains
 
 if __name__ == "__main__":
-    print(main())
+    print(solve())

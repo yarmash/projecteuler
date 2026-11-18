@@ -5,7 +5,7 @@
 from itertools import repeat
 
 
-def main():
+def solve():
     row_len = 50
     a, b, c, d = 1, 2, 4, 8
 
@@ -16,4 +16,4 @@ def main():
 
 
 if __name__ == "__main__":
-    print(main())
+    print(solve())

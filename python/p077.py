@@ -7,7 +7,7 @@ from itertools import count
 from utils import prime_sieve_lazy
 
 
-def main():
+def solve():
     nways = 5000
 
     for num in count(10):
@@ -26,4 +26,4 @@ def main():
 
 
 if __name__ == "__main__":
-    print(main())
+    print(solve())

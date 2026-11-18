@@ -10,7 +10,7 @@ from utils import num_of_divisors, prime_sieve
 num_of_divisors = lru_cache(maxsize=None)(partial(num_of_divisors,
                                                   primes=prime_sieve(1000)))
 
-def main():
+def solve():
     for n in count(1):
         divisors = (num_of_divisors((n+1)//2) * num_of_divisors(n) if n & 1
                     else num_of_divisors(n//2) * num_of_divisors(n+1))
@@ -20,4 +20,4 @@ def main():
 
 
 if __name__ == "__main__":
-    print(main())
+    print(solve())

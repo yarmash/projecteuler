@@ -5,7 +5,7 @@
 from utils import is_palindrome
 
 
-def main():
+def solve():
     lim = 10**8
     squares = [x*x for x in range(1, 7072)]  # 7071^2 + 7072^2 > 10^8
     seen = set()
@@ -24,4 +24,4 @@ def main():
 
 
 if __name__ == "__main__":
-    print(main())
+    print(solve())

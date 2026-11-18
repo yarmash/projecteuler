@@ -3,7 +3,7 @@
 """Problem 28: Number Spiral Diagonals"""
 
 
-def main():
+def solve():
     size = 1001
     n = 1
     result = 0
@@ -22,4 +22,4 @@ def main():
 
 
 if __name__ == '__main__':
-    print(main())
+    print(solve())

@@ -9,7 +9,7 @@ MOD = 1_000_000
 
 # Euler's pentagonal-number recurrence for the partition function:
 # https://en.wikipedia.org/wiki/Partition_function_(number_theory)#Recurrence_relations
-def main():
+def solve():
     partitions = [1]
 
     for n in count(1):
@@ -37,4 +37,4 @@ def main():
 
 
 if __name__ == "__main__":
-    print(main())
+    print(solve())

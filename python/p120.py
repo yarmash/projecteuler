@@ -3,7 +3,7 @@
 """Problem 120: Square Remainders"""
 
 
-def main():
+def solve():
     # r == 2*a*n % (a*a) for n odd, and 2 for n even.
     # For a ≥ 3, 2 < 2*1*a < a*a, so the maximal remainder is obtained for
     # some odd exponent n. To maximize r, 2*n must be the largest
@@ -12,4 +12,4 @@ def main():
 
 
 if __name__ == "__main__":
-    print(main())
+    print(solve())

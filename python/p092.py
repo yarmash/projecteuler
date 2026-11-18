@@ -5,7 +5,7 @@
 from functools import lru_cache
 
 
-def main():
+def solve():
 
     @lru_cache(maxsize=None)
     def sum_squares(num):
@@ -36,4 +36,4 @@ def main():
 
 
 if __name__ == "__main__":
-    print(main())
+    print(solve())

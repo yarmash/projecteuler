@@ -25,7 +25,7 @@ def is_special_sum_set(s):
     return True
 
 
-def main():
+def solve():
     candidates = []
 
     # make an educated guess about limits, based on the problem definition
@@ -39,4 +39,4 @@ def main():
 
 
 if __name__ == '__main__':
-    print(main())
+    print(solve())

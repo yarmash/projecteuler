@@ -2,7 +2,7 @@
 
 """Problem 53: Combinatoric Selections"""
 
-def main():
+def solve():
     cnt = 0
     # the C(n, r) numbers resemble the Pascal's Triangle
     triangle = [1]*101
@@ -16,4 +16,4 @@ def main():
 
 
 if __name__ == "__main__":
-    print(main())
+    print(solve())

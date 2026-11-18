@@ -8,7 +8,7 @@ from itertools import count
 import utils
 
 
-def main():
+def solve():
     target = 2000
     cnt = 2  # n == 1 in layer 0 and n == 2 in layer 1 satisfy PD(n) = 3
     is_prime = lru_cache(maxsize=None)(utils.is_prime)
@@ -27,4 +27,4 @@ def main():
 
 
 if __name__ == "__main__":
-    print(main())
+    print(solve())

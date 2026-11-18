@@ -119,7 +119,7 @@ class Hand:
         yield self.values
 
 
-def main():
+def solve():
     cnt = 0
 
     deck = {kind+suit: Card(kind, suit) for kind in "23456789TJQKA"
@@ -136,4 +136,4 @@ def main():
 
 
 if __name__ == "__main__":
-    print(main())
+    print(solve())

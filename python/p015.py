@@ -5,10 +5,10 @@
 from math import comb
 
 
-def main():
+def solve():
     size = 20
     return comb(size+size, size)
 
 
 if __name__ == '__main__':
-    print(main())
+    print(solve())

@@ -9,7 +9,7 @@ from math import ceil, sqrt
 from utils import get_path
 
 
-def main():
+def solve():
     words = get_path('data', 'words.txt').read_text().split('","')
     words[0] = words[0][1:]
     words[-1] = words[-1][:-1]
@@ -54,4 +54,4 @@ def main():
 
 
 if __name__ == '__main__':
-    print(main())
+    print(solve())

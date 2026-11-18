@@ -5,7 +5,7 @@
 from math import factorial
 
 
-def main():
+def solve():
     def nth_perm(s, n):
         if len(s) < 2:
             return s
@@ -16,4 +16,4 @@ def main():
 
 
 if __name__ == '__main__':
-    print(main())
+    print(solve())

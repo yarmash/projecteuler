@@ -7,7 +7,7 @@ from functools import lru_cache
 from utils import is_prime, prime_sieve
 
 
-def main():
+def solve():
     primes = prime_sieve(8500)
 
     @lru_cache(maxsize=None)
@@ -31,4 +31,4 @@ def main():
 
 
 if __name__ == "__main__":
-    print(main())
+    print(solve())

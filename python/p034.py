@@ -2,7 +2,7 @@
 
 """Problem 34: Digit Factorials"""
 
-def main():
+def solve():
     factorials = [
         1,
         1,
@@ -29,4 +29,4 @@ def main():
     return res
 
 if __name__ == "__main__":
-    print(main())
+    print(solve())

@@ -5,7 +5,7 @@
 from math import isqrt
 
 
-def main():
+def solve():
     limit = 1_000_000
     target = 10
     # One byte per n: translate() adds 1 to a whole slice in C. The count
@@ -28,4 +28,4 @@ def main():
 
 
 if __name__ == "__main__":
-    print(main())
+    print(solve())

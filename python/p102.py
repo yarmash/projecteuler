@@ -5,7 +5,7 @@
 from utils import get_path
 
 
-def main():
+def solve():
     cnt = 0
 
     with get_path("data", "triangles.txt").open() as data_file:
@@ -21,4 +21,4 @@ def main():
 
 
 if __name__ == "__main__":
-    print(main())
+    print(solve())

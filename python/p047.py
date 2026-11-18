@@ -5,7 +5,7 @@
 from utils import prime_sieve
 
 
-def main():
+def solve():
     lim = 1_000_000
     # translate() adds 1 to a whole slice in C. One byte per number is enough:
     # a number below 10^6 has at most 7 distinct prime factors
@@ -21,4 +21,4 @@ def main():
 
 
 if __name__ == "__main__":
-    print(main())
+    print(solve())

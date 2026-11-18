@@ -5,7 +5,7 @@
 from utils import prime_sieve
 
 
-def main():
+def solve():
     primes = prime_sieve(20000)
     primes_set = frozenset(primes)
 
@@ -28,4 +28,4 @@ def main():
     return product
 
 if __name__ == "__main__":
-    print(main())
+    print(solve())

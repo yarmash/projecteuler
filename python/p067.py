@@ -7,12 +7,12 @@ import p018
 from utils import get_path
 
 
-def main():
+def solve():
     with get_path("data", "triangle.txt").open() as data_file:
         triangle = [[int(d) for d in line.split()] for line in data_file]
 
-    return p018.main(triangle)
+    return p018.solve(triangle)
 
 
 if __name__ == "__main__":
-    print(main())
+    print(solve())

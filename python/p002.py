@@ -3,7 +3,7 @@
 """Problem 2: Even Fibonacci Numbers"""
 
 
-def main():
+def solve():
     limit = 4_000_000
     curr_even, prev_even, Σ = 2, 0, 0
 
@@ -14,4 +14,4 @@ def main():
 
 
 if __name__ == "__main__":
-    print(main())
+    print(solve())

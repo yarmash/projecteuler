@@ -7,7 +7,7 @@ from math import sqrt
 from utils import prime_sieve, sum_of_proper_divisors
 
 
-def main():
+def solve():
     LIMIT = 28123
     primes = prime_sieve(int(sqrt(LIMIT)))
     a_numbers = [i for i in range(12, LIMIT+1) if sum_of_proper_divisors(i, primes) > i]
@@ -28,4 +28,4 @@ def main():
     return sum(filter(not_sum, range(LIMIT, 0, -1)))
 
 if __name__ == "__main__":
-    print(main())
+    print(solve())

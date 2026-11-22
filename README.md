@@ -22,34 +22,16 @@ What is in here
 - `doc/` - downloaded Project Euler overview PDFs for some solved problems.
 - `answers` - known numeric answers, one per line, useful for quick checks.
 
-Running Python solutions
-------------------------
+Python code structure
+---------------------
 
 The Python project lives in `python/` and uses `uv` for its development
-environment, but the solutions themselves are regular scripts. From the
-`python/` directory, run one with Python:
+environment, but the solutions themselves are regular scripts. Each defines
+`solve()`, which returns the answer; running the file prints it.
+Alternate-language solutions use whatever entry point the language requires,
+such as `main` in C, Go and Java.
 
-```sh
-cd python
-python p001.py
-```
-
-Most files are also executable, so this works too:
-
-```sh
-./p001.py
-```
-
-Each solution defines `solve()`, which returns the answer; running the file
-prints it. Alternate-language solutions use whatever entry point the language
-requires, such as `main` in C, Go and Java.
-
-The test suite uses pytest, so it runs through the development environment.
-From the same directory:
-
-```sh
-uv run pytest
-```
+`python/tests/README.md` covers the test suite and how to run it.
 
 Why this exists
 ---------------
